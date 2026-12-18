@@ -130,6 +130,8 @@ public class HelloController {
 
 
 
-Output:
+### Output:
+<img width="1912" height="1188" alt="Screenshot 2026-04-24 at 2 12 15 PM" src="https://github.com/user-attachments/assets/603abcda-1556-4d47-b00c-e7e3773f7be3" />
 
-
+### Result:
+Thus, a Simple Web Server was successfully developed using Spring Boot. It handles basic HTTP requests and returns appropriate responses through RESTful endpoints.
